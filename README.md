@@ -213,6 +213,7 @@ ce the modern look and feel of the Windows Terminal.
 * [Myna](https://github.com/sayyadirfanali/Myna) A monospace typeface designed for symbol-rich programming
 * [Mapple Mono](https://font.subf.dev/) A open source monospace font
 * [Paper Mono](https://paper.design/mono)
+* [Open Mono](https://openmono.com/) A monospace family for code and terminals. 90 styles, code ligatures.
 
 ### Combined
 * [googlei18n/noto-fonts](https://github.com/googlei18n/noto-fonts)
