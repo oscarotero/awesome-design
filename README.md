@@ -77,6 +77,7 @@
 
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
+* [Tattoo Stencil Online](https://tattoostencilonline.com/) Free browser-based photo-to-stencil editor and 1:1 thermal PDF studio with local-only PNG and single-page PDF export (no sign-up).
 
 ## Fonts
 
