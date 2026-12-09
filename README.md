@@ -77,6 +77,7 @@
 
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
+* [TrueDraft CAD](https://www.truedraftcad.com/) Open-source (AGPL-3.0) browser-native 2D/3D floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and 3D STL/OBJ export.
 
 ## Fonts
 
