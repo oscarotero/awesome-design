@@ -78,6 +78,7 @@
 
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
+* [Offline GIF Editor](https://offlinegifeditor.com/) Client-side animated GIF, WebP, and sprite-sheet editor for UI motion clips, with zero uploads.
 
 ## Fonts
 
