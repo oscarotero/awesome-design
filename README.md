@@ -25,6 +25,7 @@
 * [Resilient Web Design (by Jeremy Keith)](https://resilientwebdesign.com/)
 * [Product Design Psychology](https://productdesignpsychology.com/)
 * [Storied Colors](https://storiedcolors.com/)
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) An open-source guide to 176 web animation techniques, each with a live demo, a few plain settings and a ready prompt to paste into an AI assistant.
 
 ## UI galleries/guides
 
