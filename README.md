@@ -66,6 +66,7 @@
 * [Open Peeps](https://www.openpeeps.com/)
 * [Open Doodles](https://www.opendoodles.com/)
 * [Payforlayers](http://payforlayers.com/)
+* [PencilTale](https://penciltale.in/)
 
 ## Photos
 
