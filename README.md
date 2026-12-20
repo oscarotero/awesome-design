@@ -78,6 +78,7 @@
 
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
+* [Free Bubble Letters](https://freebubbleletters.org/) Online bubble letter generator with SVG, PNG, and printable PDF export.
 
 ## Fonts
 
