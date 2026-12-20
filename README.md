@@ -78,6 +78,7 @@
 
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
+* [DrawMini](https://drawmini.com/) Free Paint 11 style drawing app in the browser for people without Windows, no account, no AI.
 
 ## Fonts
 
