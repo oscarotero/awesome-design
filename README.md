@@ -5,7 +5,6 @@
 * [Design Principles](https://principles.design/)
 * [Adele - Design Systems](https://adele.uxpin.com/)
 * [Design Systems Repo](https://designsystemsrepo.com/)
-* [Everyone's Design](https://everyonesdesign.pages.dev/) A free, searchable reference archive of 76 brand design systems with colour, typography, component and radius tokens, published in English, Korean and Japanese. Every brand is downloadable as CSS custom properties or JSON design tokens with no sign-up, and the source data set is open source on GitHub.
 * [Style Guides](http://styleguides.io/)
 * [Laws of UX](https://lawsofux.com/)
 * [Humane by Design](https://humanebydesign.com/)
@@ -28,7 +27,6 @@
 
 ## UI galleries/guides
 
-* [Refto Explore](https://refto.one/explore) Free, no-signup curated gallery of website and product interface screenshots.
 * [Component gallery](https://component.gallery/) Repository of interface components based on examples from the world of design systems.
 
 ## SVG Icons
