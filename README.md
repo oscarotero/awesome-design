@@ -79,7 +79,7 @@
 * [Photopea](https://www.photopea.com/) Online Photo editor, similar to Photoshop.
 * [Krita](https://krita.org/) Professional free and opensource painting program.
 
-## Fonts
+* [PixelArtHive](https://pixelarthive.com/) — Free browser-based tool for converting images to pixel art and upscaling pixel-art sprites; processing runs locally in the browser.\n\n## Fonts
 
 > :+1: Available as variable font
 
